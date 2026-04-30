@@ -191,6 +191,98 @@
       margin-bottom: 46px;
     }
 
+    .reel-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 10px;
+    }
+
+    .reel-tab {
+      padding: 24px 20px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(255,183,3,0.12), rgba(255,255,255,0.04));
+      border: 1px solid rgba(255,183,3,0.22);
+      transition: 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .reel-tab::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(255,183,3,0.2), transparent 45%);
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+
+    .reel-tab:hover {
+      transform: translateY(-7px);
+      border-color: rgba(255,183,3,0.7);
+    }
+
+    .reel-tab:hover::before { opacity: 1; }
+
+    .reel-tab h3 {
+      position: relative;
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .reel-tab p {
+      position: relative;
+      color: #c7c7c7;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .reel-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 10px;
+    }
+
+    .reel-tab {
+      padding: 24px 20px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(255,183,3,0.12), rgba(255,255,255,0.04));
+      border: 1px solid rgba(255,183,3,0.22);
+      transition: 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .reel-tab::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(255,183,3,0.2), transparent 45%);
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+
+    .reel-tab:hover {
+      transform: translateY(-7px);
+      border-color: rgba(255,183,3,0.7);
+    }
+
+    .reel-tab:hover::before { opacity: 1; }
+
+    .reel-tab h3 {
+      position: relative;
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .reel-tab p {
+      position: relative;
+      color: #c7c7c7;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -234,8 +326,8 @@
     .timeline-item {
       padding: 28px;
       border-left: 3px solid #ffb703;
-      background: rgba(255,255,255,0.055);
-      border-radius: 0 24px 24px 0;
+      background: r.grid { grid-template-columns: 1fr; }
+      .reel-tabs { grid-template-columns: 1fr; }radius: 0 24px 24px 0;
     }
 
     .timeline-item h3 { font-size: 23px; margin-bottom: 8px; }
@@ -246,7 +338,8 @@
       text-align: center;
       padding: 60px 30px;
       border-radius: 34px;
-      background: linear-gradient(135deg, rgba(255,183,3,0.15), rgba(255,0,92,0.12), rgba(255,255,255,0.05));
+      backgroun<a href="#reels">Reels</a>
+        <a href="#services">Services</a>255,183,3,0.15), rgba(255,0,92,0.12), rgba(255,255,255,0.05));
       border: 1px solid rgba(255,255,255,0.12);
     }
 
@@ -270,9 +363,7 @@
       border-top: 1px solid rgba(255,255,255,0.08);
     }
 
-    @media (max-width: 850px) {
-      .hero { grid-template-columns: 1fr; padding-top: 140px; }
-      .grid { grid-template-columns: 1fr; }
+    
       .nav-links { display: none; }
       h1 { letter-spacing: -2px; }
       .hero-card { min-height: 360px; }
@@ -288,10 +379,33 @@
       <div class="logo">Pritesh<span>.</span></div>
       <div class="nav-links">
         <a href="#home">Home</a>
+        <a href="#reels">Reels</a>
         <a href="#services">Services</a>
         <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a href="#experience">Expe<section id="reels">
+    <h2 class="section-title">Reel Categories</h2>
+    <p class="section-subtitle">Choose the reel style you need. I edit different types of content with cinematic pacing, clean text, music sync, and professional finishing.</p>
+    <div class="reel-tabs">
+      <div class="reel-tab">
+        <h3>Jewellery</h3>
+        <p>Premium product reels with luxury feel, shine highlights, smooth close-ups, and elegant typography.</p>
+      </div>
+      <div class="reel-tab">
+        <h3>Informative</h3>
+        <p>Educational reels with strong hooks, captions, icons, motion graphics, and clear message flow.</p>
+      </div>
+      <div class="reel-tab">
+        <h3>Transition</h3>
+        <p>Trendy transition edits with beat sync, speed ramps, masking, and smooth cinematic movement.</p>
+      </div>
+      <div class="reel-tab">
+        <h3>Wedding</h3>
+        <p>Emotional wedding reels with cinematic color grading, soft moments, music flow, and storytelling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">ref="#contact">Contact</a>
       </div>
     </nav>
   </header>
@@ -313,6 +427,29 @@
       <div class="card-text">
         <h3>Editing with emotion.</h3>
         <p>Reels, ads, cinematic cuts, motion graphics, transitions, and color grading.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reels">
+    <h2 class="section-title">Reel Categories</h2>
+    <p class="section-subtitle">Choose the reel style you need. I edit different types of content with cinematic pacing, clean text, music sync, and professional finishing.</p>
+    <div class="reel-tabs">
+      <div class="reel-tab">
+        <h3>Jewellery</h3>
+        <p>Premium product reels with luxury feel, shine highlights, smooth close-ups, and elegant typography.</p>
+      </div>
+      <div class="reel-tab">
+        <h3>Informative</h3>
+        <p>Educational reels with strong hooks, captions, icons, motion graphics, and clear message flow.</p>
+      </div>
+      <div class="reel-tab">
+        <h3>Transition</h3>
+        <p>Trendy transition edits with beat sync, speed ramps, masking, and smooth cinematic movement.</p>
+      </div>
+      <div class="reel-tab">
+        <h3>Wedding</h3>
+        <p>Emotional wedding reels with cinematic color grading, soft moments, music flow, and storytelling.</p>
       </div>
     </div>
   </section>
